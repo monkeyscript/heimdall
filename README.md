@@ -41,3 +41,5 @@ Install via F-Droid for seamless setup and automatic updates:
 ## 💡 Feedback & Feature Requests
 
 Have a suggestion or found a bug? Please [open an issue](https://github.com/monkeyscript/heimdall/issues)—feedback and contributions are always welcome!
+
+> 🤖 *Full disclosure: shamelessly vibecoded with AI out of pure spite for SMS spam.*
